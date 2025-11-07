@@ -1,0 +1,8 @@
+# MCP example: server + client over STDIO and HTTP (SSE)
+mcp==1.19.0
+anyio>=4.5
+httpx>=0.27.1
+httpx-sse>=0.4
+pydantic>=2.11.0
+pydantic-settings>=2.5.2
+uvicorn>=0.38.0
